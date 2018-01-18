@@ -1,1 +1,3 @@
-Welcome to the pfarrjugend-bnstst.github.io wiki!
+Willkommen im Wiki!
+
+Hier können wir Ideen sammeln, uns gegenseitig Sachen erklären, etc...
