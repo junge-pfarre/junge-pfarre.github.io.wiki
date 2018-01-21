@@ -1,0 +1,17 @@
+**Homepage: Aktuelles**
+- Veranstaltungen
+  - Bibelteilen
+  - Fahrgemeinschaft Jugendvigil
+  - Lobpreisabend
+  - evtl. Jugendstunden
+- Fotos
+- Location
+- Material
+  - Gebete
+  - Lieder
+  - Dokumente
+  - Links
+- Über uns
+
+____
+_Quelle: https://github.com/pfarrjugend-bnstst/pfarrjugend-bnstst.github.io/issues/6_
