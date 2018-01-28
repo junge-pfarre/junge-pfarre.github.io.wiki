@@ -7,10 +7,10 @@
 - Fotos
 - Location
 - Material
-  - Gebete
-  - Lieder
-  - Downloads
-  - Links
+  - Gebete ✅ 
+  - Lieder ✅ 
+  - Downloads ✅ 
+  - Links ✅ 
 - Über uns
 
 ____
