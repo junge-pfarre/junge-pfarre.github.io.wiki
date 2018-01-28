@@ -1,15 +1,15 @@
 **Homepage: Aktuelles**
 - Veranstaltungen
   - Bibelteilen
-  - Fahrgemeinschaft Jugendvigil
-  - Lobpreisabend
-  - evtl. Jugendstunden
+  - Fahrgemeinschaft Jugendvigil ✅ 
+  - Lobpreisabend ✅ 
+  - ~evtl. Jugendstunden~
 - Fotos
 - Location
 - Material
   - Gebete
   - Lieder
-  - Dokumente
+  - Downloads
   - Links
 - Über uns
 
