@@ -6,7 +6,7 @@
   - ~evtl. Jugendstunden~
 - Fotos
 - Location
-- Material
+- Material ✅ 
   - Gebete ✅ 
   - Lieder ✅ 
   - Downloads ✅ 
