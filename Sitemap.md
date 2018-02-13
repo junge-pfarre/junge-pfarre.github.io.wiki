@@ -4,7 +4,7 @@
   - Fahrgemeinschaft Jugendvigil ✅ 
   - Lobpreisabend ✅ 
   - ~evtl. Jugendstunden~
-- Fotos
+- Fotos ✅ 
 - Location
 - Material ✅ 
   - Gebete ✅ 
