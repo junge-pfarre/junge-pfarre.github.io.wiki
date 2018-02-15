@@ -1,5 +1,6 @@
 **Homepage: Aktuelles**
 - Veranstaltungen
+  - Kalender ✅ 
   - Bibelteilen
   - Fahrgemeinschaft Jugendvigil ✅ 
   - Lobpreisabend ✅ 
