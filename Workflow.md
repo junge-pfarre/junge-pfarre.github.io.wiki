@@ -1,3 +1,4 @@
+0. Gegebenfalls bestehendes persönliches Repository löschen.
 1. Original-Repository forken
 2. Committen (logische Einheiten bilden)
 3. Pull Request (PR)
