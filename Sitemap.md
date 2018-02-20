@@ -1,5 +1,5 @@
 **Homepage: Aktuelles**
-- Veranstaltungen
+- Termine
   - Kalender ✅ 
   - Bibelteilen ✅ 
   - Fahrgemeinschaft Jugendvigil ✅ 
