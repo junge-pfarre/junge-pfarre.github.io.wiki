@@ -1,13 +1,13 @@
 **Homepage: Aktuelles**
 - Veranstaltungen
   - Kalender ✅ 
-  - Bibelteilen
+  - Bibelteilen ✅ 
   - Fahrgemeinschaft Jugendvigil ✅ 
   - Lobpreisabend ✅ 
   - ~evtl. Jugendstunden~
 - Fotos ✅ 
 - Location
-- Material ✅ 
+- Material
   - Gebete ✅ 
   - Lieder ✅ 
   - Downloads ✅ 
