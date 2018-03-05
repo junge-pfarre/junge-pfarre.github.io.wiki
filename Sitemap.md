@@ -6,7 +6,7 @@
   - Lobpreisabend ✅ 
   - ~evtl. Jugendstunden~
 - Fotos 
-  - Rückblick ✅
+  - Veranstaltungsfotos ✅
 - Location
   - Frauenkirche ✅ 
 - Material
